@@ -1,0 +1,11 @@
+[project]
+name = "math-solver-agent"
+version = "0.1.0"
+description = "A GenAI agent that solves math problems using Claude"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "genai-protocol==1.0.9",
+    "anthropic>=0.40.0",
+    "python-dotenv>=1.0.0",
+]
